@@ -1,0 +1,1579 @@
+Welcome to the Administriranje wiki!
+<center>'''Model sustava za upravljanje razredom'''</center>
+
+
+'''Sadržaj:'''[#__RefHeading___Toc431857487 1.][#__RefHeading___Toc431857487 ][#__RefHeading___Toc431857487 Zahtjevi korisnika7]
+
+[#__RefHeading___Toc431857488 1.1.][#__RefHeading___Toc431857488 ][#__RefHeading___Toc431857488 Dijagram slučajeva korištenja8]
+
+[#__RefHeading___Toc431857489 2.][#__RefHeading___Toc431857489 ][#__RefHeading___Toc431857489 Model sustava za upravljanje razredom9]
+
+[#__RefHeading___Toc431857490 PHPMYRESERVATION9]
+
+[#__RefHeading___Toc431857491 JQGRID9]
+
+[#__RefHeading___Toc431857492 2.1.][#__RefHeading___Toc431857492 ][#__RefHeading___Toc431857492 Model baze podataka11]
+
+[#__RefHeading___Toc431857493 2.2.][#__RefHeading___Toc431857493 ][#__RefHeading___Toc431857493 Zahtjev za okruženjem potrebnim za realizaciju projekta12]
+
+[#__RefHeading___Toc431857494 2.3.][#__RefHeading___Toc431857494 ][#__RefHeading___Toc431857494 Prilagodba sučelja phpMyreservation sučelju sustava za administriranje nastavom14]
+
+[#__RefHeading___Toc431857495 2.4.][#__RefHeading___Toc431857495 ][#__RefHeading___Toc431857495 MVC model zahtjeva i njegov grafički prikaz iz već pripremljene projektne dokumentacije21]
+
+[#__RefHeading___Toc431857496 2.4.1.][#__RefHeading___Toc431857496 ][#__RefHeading___Toc431857496 Model22]
+
+[#__RefHeading___Toc431857497 2.4.2.][#__RefHeading___Toc431857497 ][#__RefHeading___Toc431857497 View23]
+
+[#__RefHeading___Toc431857498 2.4.3.][#__RefHeading___Toc431857498 ][#__RefHeading___Toc431857498 Controller24]
+
+[#__RefHeading___Toc431857499 2.5.][#__RefHeading___Toc431857499 ][#__RefHeading___Toc431857499 Implementacija koda po MVC komponentama24]
+
+[#__RefHeading___Toc431857500 2.6.][#__RefHeading___Toc431857500 ][#__RefHeading___Toc431857500 Kreiranje kolegija24]
+
+[#__RefHeading___Toc431857501 2.6.1.][#__RefHeading___Toc431857501 ][#__RefHeading___Toc431857501 Dijagram slijeda kreiranje25]
+
+[#__RefHeading___Toc431857502 2.6.2.][#__RefHeading___Toc431857502 ][#__RefHeading___Toc431857502 ControllerKreiranjeKolegija25]
+
+[#__RefHeading___Toc431857503 2.6.3.][#__RefHeading___Toc431857503 ][#__RefHeading___Toc431857503 ModelTablice26]
+
+[#__RefHeading___Toc431857504 2.7.][#__RefHeading___Toc431857504 ][#__RefHeading___Toc431857504 Pridruživanje studenata kolegiju29]
+
+[#__RefHeading___Toc431857505 2.7.1.][#__RefHeading___Toc431857505 ][#__RefHeading___Toc431857505 Dijagram aktivnosti za dodavanje studenata kolegiju31]
+
+[#__RefHeading___Toc431857506 2.7.2.][#__RefHeading___Toc431857506 ][#__RefHeading___Toc431857506 ControllerView32]
+
+[#__RefHeading___Toc431857507 2.7.3.][#__RefHeading___Toc431857507 ][#__RefHeading___Toc431857507 ControllerUpload36]
+
+[#__RefHeading___Toc431857508 2.7.4.][#__RefHeading___Toc431857508 ][#__RefHeading___Toc431857508 Model: Baza38]
+
+[#__RefHeading___Toc431857509 2.7.5.][#__RefHeading___Toc431857509 ][#__RefHeading___Toc431857509 ControllerGrid38]
+
+[#__RefHeading___Toc431857510 2.7.6.][#__RefHeading___Toc431857510 ][#__RefHeading___Toc431857510 Model Studenti39]
+
+[#__RefHeading___Toc431857511 2.7.7.][#__RefHeading___Toc431857511 ][#__RefHeading___Toc431857511 ViewGrid41]
+
+[#__RefHeading___Toc431857512 2.7.8.][#__RefHeading___Toc431857512 ][#__RefHeading___Toc431857512 ViewFormaUpload43]
+
+[#__RefHeading___Toc431857513 2.8.][#__RefHeading___Toc431857513 ][#__RefHeading___Toc431857513 Evidencija43]
+
+[#__RefHeading___Toc431857514 2.8.1.][#__RefHeading___Toc431857514 ][#__RefHeading___Toc431857514 Dijagram Slijeda Evidencija44]
+
+[#__RefHeading___Toc431857515 2.8.2.][#__RefHeading___Toc431857515 ][#__RefHeading___Toc431857515 Controller Evidencija Kod45]
+
+[#__RefHeading___Toc431857516 2.8.3.][#__RefHeading___Toc431857516 ][#__RefHeading___Toc431857516 Kod ViewEvidencija46]
+
+[#__RefHeading___Toc431857517 2.9.][#__RefHeading___Toc431857517 ][#__RefHeading___Toc431857517 PrijavaKolokvija46]
+
+[#__RefHeading___Toc431857518 2.10.][#__RefHeading___Toc431857518 ][#__RefHeading___Toc431857518 Prijava Ispita50]
+
+[#__RefHeading___Toc431857519 2.11.][#__RefHeading___Toc431857519 ][#__RefHeading___Toc431857519 Odjava ispta51]
+
+[#__RefHeading___Toc431857520 2.12.][#__RefHeading___Toc431857520 ][#__RefHeading___Toc431857520 Grupiranje52]
+
+[#__RefHeading___Toc431857521 2.12.1.][#__RefHeading___Toc431857521 ][#__RefHeading___Toc431857521 ControllerView62]
+
+[#__RefHeading___Toc431857522 2.12.2.][#__RefHeading___Toc431857522 ][#__RefHeading___Toc431857522 View FormaGrupiranje64]
+
+[#__RefHeading___Toc431857523 2.12.3.][#__RefHeading___Toc431857523 ][#__RefHeading___Toc431857523 Kod Model IspitneGrupe65]
+
+[#__RefHeading___Toc431857524 2.13.][#__RefHeading___Toc431857524 ][#__RefHeading___Toc431857524 Rezervacija Dvorana66]
+
+[#__RefHeading___Toc431857525 2.14.][#__RefHeading___Toc431857525 ][#__RefHeading___Toc431857525 Brisanje kolegija67]
+
+[#__RefHeading___Toc431857526 2.15.][#__RefHeading___Toc431857526 ][#__RefHeading___Toc431857526 ControllerGrid68]
+
+[#__RefHeading___Toc431857527 2.16.][#__RefHeading___Toc431857527 ][#__RefHeading___Toc431857527 Napredno pretraživanje i dodavanje studenata73]
+
+[#__RefHeading___Toc431857528 2.17.][#__RefHeading___Toc431857528 ][#__RefHeading___Toc431857528 Postavljanje aplikacije na poslužitelj koji nudi besplatno udomljavanje web servisa u nekomercijalne svrhe74]'''Popis slika'''[#__RefHeading___Toc431857594 Slika 1.1:1 Prikaz dijagrama slučajeva korištenja][#__RefHeading___Toc431857594 8]
+
+[#__RefHeading___Toc431857595 Slika 1.1:1 Prikaz razriješenih slučajeva korištenja instalacijom jqGrid kontrole10]
+
+[#__RefHeading___Toc431857596 Slika 2.1:1 Model baze podataka11]
+
+[#__RefHeading___Toc431857597 Slika 2.2:1 Ilustracija zahtjeva za okruženjem12]
+
+[#__RefHeading___Toc431857598 Slika 2.2:2 Dijagram aktivnosti logiranje/registriranje12]
+
+[#__RefHeading___Toc431857599 Slika 2.2:3 Izgled formi logiranje i registriranje13]
+
+[#__RefHeading___Toc431857600 Slika 2.3:1 Ilustracija prilagodbe sučelja14]
+
+[#__RefHeading___Toc431857601 Slika 2.3:2 Lista kreiranih kolegija15]
+
+[#__RefHeading___Toc431857602 Slika 2.3:3 primjer tablice generirane pomoću jqGrid kontrole17]
+
+[#__RefHeading___Toc431857603 Slika 2.3:4 Funkcionalnost klase Prikaz19]
+
+[#__RefHeading___Toc431857604 Slika 2.3:5 Prikaz nove stavke20]
+
+[#__RefHeading___Toc431857605 Slika 2.3:6 Identifikacija korisnika od strane LMS sustava20]
+
+[#__RefHeading___Toc431857606 Slika 2.4:1 MVC arhitekture21]
+
+[#__RefHeading___Toc431857607 Slika 2.4:2 Agregacija21]
+
+[#__RefHeading___Toc431857608 Slika 2.4:3 Dijagram klasa Model22]
+
+[#__RefHeading___Toc431857609 Slika 2.4:4 Dijagram klasa View23]
+
+[#__RefHeading___Toc431857610 Slika 2.4:5 Dijagram klasa Controller24]
+
+[#__RefHeading___Toc431857611 Forma za kreiranje novog kolegija posredstvom gore opisanog sučelja je prikazana na slici: (Sl.][#__RefHeading___Toc431857611 2.3:2][#__RefHeading___Toc431857611 )24]
+
+[#__RefHeading___Toc431857612 Slika 2.6:1 Dijagram slijeda za kreiranje kolegija25]
+
+[#__RefHeading___Toc431857613 Slika 4:12 primjer tablice generirane pomoću jqGrid kontrole30]
+
+[#__RefHeading___Toc431857614 Slika 2.7:1 Odabir Xml datoteke31]
+
+[#__RefHeading___Toc431857615 Slika 2.7:2 Dijagram aktivnosti za dodavanje studenata kolegiju31]
+
+[#__RefHeading___Toc431857616 Slika 2.7:3 Kod ControllerUpload klase36]
+
+[#__RefHeading___Toc431857617 Slika 2.7:4 Izgled Xml dokumenta37]
+
+[#__RefHeading___Toc431857618 Slika 2.7:5 Kod modela Baza38]
+
+[#__RefHeading___Toc431857619 Slika 2.7:6 Osnovvni kod ControllerGrid klase38]
+
+[#__RefHeading___Toc431857620 Slika 2.7:7 Kod klase modela Studenti41]
+
+[#__RefHeading___Toc431857621 Slika 2.7:8 Grid predložak View modea42]
+
+[#__RefHeading___Toc431857622 Slika 2.7:9 Kod predloška forme za upload43]
+
+[#__RefHeading___Toc431857623 Slika 2.8:1 Prikaz sučelja Evidencija44]
+
+[#__RefHeading___Toc431857624 Slika 2.8:2 Dijagram slijeda evidencije45]
+
+[#__RefHeading___Toc431857625 Slika 2.8:3 Kod klase ControllerEvidencija45]
+
+[#__RefHeading___Toc431857626 Slika 2.8:4 Kod View modela Evidencija46]
+
+[#__RefHeading___Toc431857627 Slika 2.9:1 Prikaz sučelja prijave kolokvija prije definiranja uvjeta pristupanja47]
+
+[#__RefHeading___Toc431857628 Slika 2.9:2 Prikaz tablice kolokvija nakon postavljenih uvjeta pristupanja48]
+
+[#__RefHeading___Toc431857629 Slika 4:13 Forma za kreiranje ispitnih grupa53]
+
+[#__RefHeading___Toc431857630 Slika 4:14 Grupiranje za pismeni ispit54]
+
+[#__RefHeading___Toc431857631 Slika 4:15 Tablica grupiranja za usmeni ispit u bazi podataka58]
+
+[#__RefHeading___Toc431857632 Slika 4:16 Prikaz grupiranja za pismeni ispit59]
+
+[#__RefHeading___Toc431857633 Slika 2.12:1 Prikaz načina unosa i pohrane bodova kolokvija62]
+
+[#__RefHeading___Toc431857634 Slika 2.12:2 Kod klase ControllerView u slučaju pozivanja funkcija klasa povezanih uz svrstavanje studenata u ispitne grupe63]
+
+[#__RefHeading___Toc431857635 Slika 2.12:3 Kod forme za kreiranje grupa64]
+
+[#__RefHeading___Toc431857636 Slika 2.12:4 Kod klase modela IspitneGrupe65]
+
+[#__RefHeading___Toc431857637 Slika 2.13:1 Prikaz sučelja za rezervaciju dvorana66]
+
+[#__RefHeading___Toc431857638 Slika 2.13:2 Prikaz tablice rezerviranih termina uz mogućnost dodavanja događaja67]
+
+[#__RefHeading___Toc431857639 Slika 2.14:1 Prikaz Brisanje kolegija68]
+
+[#__RefHeading___Toc431857640 Slika 2.15:1 Kod postavki stupaca jqGrida69]
+
+[#__RefHeading___Toc431857641 Slika 2.15:2 Kod postavki tablice70]
+
+[#__RefHeading___Toc431857642 Slika 2.15:3 Definiranje omogućenih operacija nad retcima, vraćanje matrice70]
+
+[#__RefHeading___Toc431857643 Slika 2.15:4 Prikaz View predloška grida uz omogućeno grupiranje tablice i kreiranje izvještaja u Excel-u71]
+
+[#__RefHeading___Toc431857644 Slika 2.15:5 Pomoćna klasa za isporuku Excel datoteke na temelju SQL upita72]
+
+[#__RefHeading___Toc431857645 Slika 2.16:1 Napredne mogućnosti jqGrid-a73]
+
+[#__RefHeading___Toc431857646 Slika 2.17:1 Kreiranje domene i računa za udomljavanje web stranice74]
+
+[#__RefHeading___Toc431857647 Slika 2.17:2 Kreiranje baze podataka75]
+
+[#__RefHeading___Toc431857648 Slika 2.17:3 Podatci baze podataka75]
+
+[#__RefHeading___Toc431857649 Slika 2.17:4 Unos tablica iz SQL datoteke76]
+
+[#__RefHeading___Toc431857650 Slika 2.17:5 Prikaz unešenih tablica76]
+
+[#__RefHeading___Toc431857651 Slika 2.17:6 Izgled Web stranice korisničkog računa77]
+
+[#__RefHeading___Toc431857652 Slika 2.17:7 Promjena naziva u config/config. php datoteci prema novoj bazi podatka][#__RefHeading___Toc431857652 78]
+
+[#__RefHeading___Toc431857653 Slika 2.17:8 Izgled web stranice nakon postavljanja][#__RefHeading___Toc431857653 78]'''Kodovi:'''[#__RefHeading___Toc431857664 1.1.1.][#__RefHeading___Toc431857664 ][#__RefHeading___Toc431857664 Kôd – Podešavanje prikaza sučelja u datoteci cnfig/js/main. js15]
+
+[#__RefHeading___Toc431857665 1.1.2.][#__RefHeading___Toc431857665 ][#__RefHeading___Toc431857665 Kôd – Kreiranje popisa kolegija sa pripadajućim karticama i sadržajem16]
+
+[#__RefHeading___Toc431857666 1.1.3.][#__RefHeading___Toc431857666 ][#__RefHeading___Toc431857666 Kôd – Dodavanje stavke u HTML preložak stavki18]
+
+[#__RefHeading___Toc431857667 1.1.4.][#__RefHeading___Toc431857667 ][#__RefHeading___Toc431857667 Kôd – Dodavanje podataka putanji19]
+
+[#__RefHeading___Toc431857668 1.1.5.][#__RefHeading___Toc431857668 ][#__RefHeading___Toc431857668 Kôd – ControllerKreiranjeKolegija26]
+
+[#__RefHeading___Toc431857669 1.1.6.][#__RefHeading___Toc431857669 ][#__RefHeading___Toc431857669 Kôd – ModelTablice28]
+
+[#__RefHeading___Toc431857670 1.1.7.][#__RefHeading___Toc431857670 ][#__RefHeading___Toc431857670 Kôd – ControllerView35]
+
+[#__RefHeading___Toc431857671 Kôd 4.10.1 – Funkcija grupiranja za pismeni ispit55]
+
+[#__RefHeading___Toc431857672 Kôd 4.10.2 – Funkcija grupiranja za usmeni ispit58]= Zahtjevi korisnika =
+# Dodavanje kolegija 
+# Za svaki kolegij omogućeno je praćenje evidencije o ocjenama, evidencije o teorijskim i praktičnim tjednim testovima, evidencije o izostancima 
+# Dodavanje studenata putem "import" funkcije (xml datoteka) 
+# Automatsko stvaranje studijskih grupa iz xml datoteke 
+# Pridruživanje studijskih grupa i/ili studenata kolegiju 
+# Dodavanje stavki za praćenje kolegiju 
+# Definiranje vrijednosti stavki na temelju aritmetičkih i relacijskih operatora primijenjenih na druge stavke za praćenje 
+# Prijave kolokvija: "import" studenata koji su prijavili kolokvij iz xml datoteke 
+# Prijave ispita: "import" studenata koji su prijavili ispit iz xml datoteke 
+# Generiranje izvještaja: 
+
+* popis studenata koji mogu dobiti potpis (npr imaju najviše 4 izostanka) 
+* popis studenata koji ne mogu dobiti potpis (npr imaju više od 4 izostanka) 
+* popis studenata koji su prijavili kolokvij, a ispunjavaju kriterij za izlazak na kolokvij (npr 6 točno riješenih praktičnih tjednih testova) 
+* popis studenata koji su prijavili ispit, a ispunjavaju kriterij za izlazak na ispit (broj izostanaka) 
+* popis studenata koji su prijavili ispit, a ispunjavaju kriterij za izlazak na usmeni ispit (npr broj izostanaka i položen praktični dio ispita putem kolokvija, min 120 bodova) 
+* popis studenata koji su prijavili ispit, a ne ispunjavaju kriterij za izlazak na usmeni ispit (broj izostanaka i položen praktični dio ispita putem kolokvija, min 120 bodova) 
+* raspored za polaganje praktičnog ispita po učionicama generiran slučajnim odabirom (npr 2 učionice po 18 studenata - svakih 45 minuta) 
+* raspored za polaganje usmenog ispita po učionicama generiran slučajnim odabirom (npr 1 učionica po 4 studenta - svakih 30 minuta) 
+* izvještaj sa svim (ili samo odabranim) elementima praćenja (kolokviji, ispiti, izostanci) 
+* Svi popisi se mogu sortirati po odabranom stupcu, pretraživati i filtrirati
+
+== Dijagram slučajeva korištenja ==
+[[Image:]]
+
+<center>Slika 1.1:1 Prikaz dijagrama slučajeva korištenja</center>
+
+
+Napomena: Dijagramom zbog opsega nije obuhvaćeno definiranje aritmetičkih, logičkih I relacijskih operatora. 
+
+= Model sustava za upravljanje razredom =
+Nakon proučavanja mogućnosti raznih popularnih sustava za upravljanje nastavom možemo utvrditi da niti jedan ne nudi rješenje za definirane zahtjeve korisnika, stoga pristupamo izgradnji vlastitog sustava koji se naknadno može ugraditi u neki od pregledanih sustava kao dodatni modul. Za kreiranje ovog projekta nije korišten niti jedan popularni besplatni okvir zbog relativne jednostavnosti aplikacije s jedne strane i vremena uloženog u učenje korištenja okvira i njegovih ograničenja, te otežanog utvrđivanja događanja u pozadini sustava što otežava otkrivanje pogreške. Ipak ovaj projekt sadrži dodane vanjske slojeve dvaju sustava kako bi tvorio samostalnu funkcionalnu cjelinu:
+
+== PHPMYRESERVATION ==
+Web bazirani sustav prvotno namijenjen rezervaciji perilice rublja po tjednima, danima i terminima. 
+
+Zaštićen je GNU licencom, odnosno otvorenog je koda . Njegov autor je mladi Norvežanin Ole Jon Bjørkum. 
+
+Detaljnije o sustavu se može pogledati na sljedećoj stranici [https://code.google.com/p/phpmyreservation https://code. google. com/p/phpmyreservation] . 
+
+Za potrebe projekta je izmijenjen dio koda javascript i php funkcija. izmijenjene su tablice baze podataka, nepotrebni dijelovi koda su izostavljeni, promijenjen je način rezerviranja tako da možemo iz kalendara odabrati datum rezervacije, a dani u tjednu su izmijenjeni u brojeve dvorana. Iz ovog projekta je preuzet i sustav logiranja/kreiranja korisnika. Ugrađeni kalendar je potpuno otvorenog koda, kako je navedeno na stranici [http://www.triconsole.com/ http://www. triconsole. com], a njegov autor je kako je vidljivo u dokumentaciji stanoviti „TJ“. 
+
+== JQGRID ==
+jqGrid je JavaScript kontrola koja preko Ajax tehnika nudi rješenja za prikazivanje i manipuliranje tabličnim podacima na webu . Budući da je grid rješenje za učitavanje podataka na strani klijenta, dinamički kroz Ajax povratne pozive, može se integrirati s bilo kojom tehnologijom na strani poslužitelja, uključujući PHP. 
+
+Njegov autor je Bugarin Tony Tomov iz tvrtke Trirand Inc, koji je pronašao rješenje za jednostavnu prezentaciju informacija iz baze podataka. jqGrid omogućava jednostavno editiranje, filtriranje, pretraživanje, sortiranje, grupiranje,dodavanje, brisanje tabličnih podataka. Osnovni paket kontrola je besplatan i otvorenog koda. Razvila se široka mreža korisnika koje za vlastite potrebe proširuju postojeća rješenja. Više podataka se može naći na stranici [http://www.trirand.com/blog http://www. trirand. com/blog] . 
+
+jqGrid rješava značajan dio priloženih korisničkih zahtjeva, odnosno slučajeva korištenja, odnosno omogućava pretraživanje, filtriranje, editiranje, sortiranje, prikaz određene liste putem SQL upita . 
+
+
+[[Image:]]
+
+<center>Slika 1.1:2 Prikaz razriješenih slučajeva korištenja instalacijom jqGrid kontrole</center>
+
+
+== Model baze podataka ==
+[[Image:]]
+
+
+<center>Slika 2.1:3 Model baze podataka</center>
+
+Prema (Sparks G. ,Database Modelling in UML)
+
+== Zahtjev za okruženjem potrebnim za realizaciju projekta ==
+<center>[[Image:]]</center>
+
+<center>Slika 2.2:4 Ilustracija zahtjeva za okruženjem</center>
+
+
+Iz sustava phpMyreservation je preuzet sistem logiranja i kreiranja korisničkog računa. 
+
+<center>[[Image:]]</center>
+
+<center>Slika 2.2:5 Dijagram aktivnosti logiranje/registriranje</center>
+
+<center>[[Image:]]</center>
+
+
+<center>Slika 2.2:6 Izgled formi logiranje i registriranje</center>
+
+
+== Prilagodba sučelja phpMyreservation sučelju sustava za administriranje nastavom ==
+<center>[[Image:]]</center>
+
+<center>Slika 2.3:7 Ilustracija prilagodbe sučelja</center>
+
+
+Početna stranica poziva potrebne funkcije i postavke konfiguracije iz okvirnog sustava phpMyreservation. 
+
+Dodali smo poveznicu na klasu Controller za kreiranje kolegija. ( Nixon R. Learning PHP, MySQL, JavaScript, CSS & HTML5) Postavljena je javascript hash() funkcija za automatsko učitavanja stranice „naslovna“, ukoliko nije zadano nešto drugo. …
+
+function hash()
+
+{ var hash = window. location. hash. slice(1);
+
+if(hash == '')
+
+{
+
+if(typeof session_logged_in != 'undefined')
+
+{
+
+page_load('');
+
+ div_hide('#content_div');
+
+$. get('view/naslovna. php', function(data) { $('#content_div'). html(data); div_fadein('#content_div'); page_loaded('about'); }); }…
+
+# 
+
+# 
+## 
+### <center>Kôd – Podešavanje prikaza sučelja u datoteci cnfig/js/main. js</center>
+
+Naslovna stranica predstavlja točku prelaska u sferu dodanog sustava za administriranje nastavom. Naslovnica preko okvira poziva stranicu „tab“ kojoj je proslijedila podatke o ID-u i nazivu korisnika, te provjerava status konekcije, odnosno ne otvara novo sučelje ako postavke logiranja nisu unesene (ispravne) (if(check_login($conn) != true) { exit; }).'' ''Stranica „tab“ sadrži okvire za glavnz zadanu karticu povezanu na formu za kreiranje kolegija i kartice koji prikazuje listu kreiranih kolegija logiranog korisnika. Potvrda forme za kreiranje kolegija time vodi na ponovno učitavanje stranice, koja ovog puta prikaže proširenu listu kolegija. 
+
+
+[[Image:]]
+
+<center>Slika 2.3:8 Lista kreiranih kolegija</center>
+
+
+Lista kolegija raspolaže podatkom proslijeđenim od sustava <nowiki>$_SESSION["user_id"]</nowiki> na temelju čega iz baze podataka odabere sve kolegije aktivnog korisnika logiranog na sustav, prosljeđujući dalje svakoj kartici kolegija, odnosno sadržaju povezanu na karticu kolegija sljedeće podatke: ID kolegija, naziv kolegija i ID korisnika. 
+
+…
+
+include '. . /model/model_kolegij. php'; include '. . /model/model_prikaz. php';
+
+$inc = new Kolegij(); 
+
+<nowiki>$kol = $inc -> GetKolegiji($_SESSION["user_id"]);</nowiki>
+
+if (is_array($kol))
+
+{
+
+foreach ($kol as $post)
+
+{ 
+
+<nowiki>$prik = new Prikaz($post->PID,$post->naziv, $_SESSION["user_id"]);</nowiki>
+
+$load = $prik->display('view. php');
+
+<nowiki>echo '<li><a href="'. $load. '" target="mainFrame" </nowiki><nowiki>onclick="loadit(this)" >' . $post->naziv . "</a></li>";</nowiki>
+
+}
+
+} …
+
+# 
+## 
+### <center>Kôd – Kreiranje popisa kolegija sa pripadajućim karticama i sadržajem</center>
+
+Otvaranjem kartice pojedinog kolegija pojavljuje se novi niz kartica koje predstavljaju pojedine stavke kolegija, koje bi odgovarale značajkama omogućenih aktivnosti u spomenutim sustavima za upravljanje nastavom. Kartice su primile potrebne podatke nužne za komunikaciju s bazom podataka, kako je već navedeno. Definirane stavke koje bi zadovoljile navedene zahtjeve korisnika obuhvaćaju unos studenata, vođenje evidencije, upravljanje prijavom i unosom bodova kolokvija, upravljanje prijavom ispita, grupiranjem studenata u ispitne grupe s dodatkom dodavanja događaja u rezervirane dvorane korisnika koje namjenjuje tekućem kolegiju. 
+
+Svaka od ovih stavki posredstvom controllera komunicira s klasom modela pojedine stavke, koje nadalje pozivaju funkcije klase modela baze. Gotovo sve spomenute stavke indirektno prosljeđuju različite upite prema bazi podataka, izlisti se prikazuju na sučelju uz pomoć elegantne jqGrid kontrole (osim stavke o evidenciji koju ta kontrola ne podržava). 
+
+
+[[Image:]]
+
+<center>Slika 2.3:9 primjer tablice generirane pomoću jqGrid kontrole</center>
+
+
+Iz gore navedenih razloga zahtjev korisnika za dodavanjem nove stavke nedefiniranih svojstava može se realizirati dodavanjem stavke u izvorni kod koji se odnosi na upravljanje stavkama. 
+
+Dovoljno je učiniti sljedeće: 
+
+* Otvoriti dokument Administriranje/view/kolegij. php i dodati naziv stavke te naziv parametra za novi okvir i odrediti postavke okvira u koji će biti smještena nova stavka. 
+
+…
+
+<nowiki><div id="container"> </nowiki>
+
+<nowiki><ul class="tabNav"></nowiki>
+
+<nowiki><li class="current"><a href="#">Unos studenata</a></li></nowiki>
+
+<nowiki><li><a href="#"> Evidencija </a></li></nowiki>
+
+<nowiki><li><a href="#">Prijava kolokvija</a></li></nowiki>
+
+<nowiki><li><a href="#">Prijava ispita</a></li></nowiki>
+
+<nowiki><li><a href="#">Grupiranje</a></li></nowiki>
+
+<nowiki><li><a href="#"></nowiki>Nova stavka<nowiki></a></li></nowiki>
+
+…
+
+
+<nowiki><div class="tabContainer"></nowiki>
+
+<nowiki><div class="tab current"></nowiki>
+
+<nowiki><iframe src="<?php echo $studenti; ?>"width="910" height="800" name = "studenti" scrolling="no"frameborder="0"></nowiki>
+
+<nowiki><p>Your browser does not support iframes. </p></nowiki>
+
+<nowiki></iframe></nowiki>
+
+<nowiki></div></nowiki>
+
+<nowiki><div class="tab"></nowiki>
+
+<nowiki><iframe src="<?php echo $evidencija; ?>"width="900" height="1500" frameborder="0"scrolling="no"></iframe> </div></nowiki>
+
+<nowiki><div class="tab"></nowiki>
+
+<nowiki><iframe src="<?php echo $kolokvij; ?>"width="910" height="800" frameborder="0"scrolling="no"></iframe></div></nowiki>
+
+<nowiki><div class="tab"></nowiki>
+
+<nowiki><iframe src="<?php echo $ispit; ?>"width="920" height="1000" frameborder="0"scrolling="no"></iframe></div></nowiki>
+
+<nowiki><div class="tab"></nowiki>
+
+<nowiki><iframe src="<?php echo $grupe;?>"width="915" height="1700" frameborder="0"style="float:center"scrolling="no"></iframe> </div></nowiki>
+
+<nowiki><div class="tab"></nowiki>
+
+<nowiki><iframe src="<?php echo </nowiki>$nova_stavka<nowiki>; ?>"width="920" height="1000" frameborder="0"scrolling="no"></iframe></div></nowiki>
+
+<nowiki></div> </div></nowiki>
+
+# 
+## 
+### <center>Kôd – Dodavanje stavke u HTML preložak stavki</center>
+
+* Otvoriti dokument Administriranje/view/view. php i dodati vrijednost prethodno odabranom parametru. 
+
+…
+
+public function set ($id, $naz,$korisnik){
+
+$prikaz = New Prikaz($id, $naz,$korisnik);
+
+$studenti = $prikaz->display('../controller/grid_view. php'). "&tablica=kolegij";
+
+$evidencija = $prikaz->display('../controller/controller_evidencija. php');
+
+$kolokvij = $prikaz->display('../controller/grid_view. php'). "&tablica=kolokvij";
+
+$ispit = $prikaz->display('../controller/grid_view.php'). "&tablica=ispit";
+
+$grupe = $prikaz->display('../controller/grid_view.php'). "&tablica=grupe";
+
+$ispit = $prikaz->display('http://www. w3schools. com');
+
+include '. . /view/kolegij. php';
+
+}
+
+}
+
+$kolegij= New View();
+
+<nowiki>$kolegij->set($_GET['id'],$_GET['ime'],$_GET['korisnik']);</nowiki>
+
+# 
+## 
+### <center>Kôd – Dodavanje podataka putanji</center>
+
+U gornjem primjeru smo dodali stavku koja se referira na neku vanjsku poveznicu. Nije definirana „tablica“ koja u navedenim slučajevima predstavlja prikaz određene jgGrid tablice. Funkcija „display“ pripada klasi modela „Prikaz“ koja automatski našoj putanji dodaje osnovne podatke o trenutnom kolegiju ako želimo dodati stavku unutar aplikacije koja će koristiti te podatke. 
+
+
+<center>[[Image:]]</center>
+
+<center>Slika 2.3:10 Funkcionalnost klase Prikaz</center>
+
+<center>[[Image:]]</center>
+
+<center>Slika 2.3:11 Prikaz nove stavke</center>
+
+Stavke kolegija možemo promatrati kao odvojeni dio ovog projekta koji se može ugraditi kao dodatak u navedene LMS sustave koji identificiraju aktivnog, logiranog korisnika i njegovu ulogu, raspolažu popisom kolegija kojima on eventualno upravlja, te prikazuju klijentu sadržaj kolegija i dozvoljene funkcionalnosti ovisno o nezaobilaznom podatcima o ID i nazivu kolegija i ulozi posjetitelja sadržaja. Ponovimo da su Id kolegija, naziv kolegija i Id korisnika temeljni podatci potrebni za pristup kreiranim stavkama kolegija. 
+
+
+<center>[[Image:]]</center>
+
+<center>Slika 2.3:12 Identifikacija korisnika od strane LMS sustava</center>
+
+''(Preuzeto sa www. myhaikuclass. com)''
+
+== MVC model zahtjeva i njegov grafički prikaz iz već pripremljene projektne dokumentacije ==
+MVC filozofija je vođena osnovnom idejom da logika aplikacije treba biti odvojena od njene prezentacije
+
+i DRY principom (Don't Repeat Yourself), odnosno „ne ponavljaj isti kod“. Neke paradigme MVC modela dopuštaju komunikaciju između MVC slojeva, dok drugi inzistiraju na tome da se svako upravljanje događajima obavlja controller. [[Image:]]
+
+<center>Slika 2.4:13 MVC arhitekture</center>
+
+
+Nerijetko dizajneri MVC uzorka bivaju vođeni načelom „keep your controllers light and your models heavy”, tj. da svu “poslovnu logiku” odnosno rasličite izračune i pozive prema bazi podataka trebaju sadržavati modeli, dok kontroleri samo posreduju u komunikaciji između View i Model sloja, dok druga “filozofska struja" ima suprotno mišljenje. View folder sadrži nekoliko html uzoraka koji za prikaz koriste vrijednosti parametara proslijeđenih od controllera. Sadrži i klasu koja definira putanju između kreiranih stavki i controllera. Klase controllera sadrže atribute koje predstavljaju objekte klasaView i Model. Time tvore svojevrsnu agregaciju. 
+
+[[Image:]]
+
+Slika 2.4:14 Agregacija
+
+Citat:“
+
+''o Objects as Attributes''
+
+''In addition to declaring attributes as intrinsic data types (int, string, etc), you can also declare data members as objects of another class. This is called aggregation in Object Oriented Analysis and Design (OOAD). Lets look at an example below: [http://www.sunilb.com/php/php5-oops-tutorial-defining-attributes-of-a-php5-class http://www. sunilb. com/php/php5-oops-tutorial-defining-attributes-of-a-php5-class] „''
+
+=== Model ===
+[[Image:]]
+
+<center>Slika 2.4:15 Dijagram klasa Model</center>
+
+=== View ===
+<center>[[Image:]]</center>
+
+<center>Slika 2.4:16 Dijagram klasa View</center>
+
+=== Controller ===
+[[Image:]]
+
+Slika 2.4:17 Dijagram klasa Controller
+
+== Implementacija koda po MVC komponentama ==
+Odabir strategije u skladu sa zahtjevima, tumačenje koda, umetanje postojećih open source komponenti
+
+različitih autora . 
+
+== Kreiranje kolegija ==
+Forma za kreiranje novog kolegija posredstvom gore opisanog sučelja je prikazana na slici: ([#_Prilagodba_sučelja_phpMyreservation Sl.]2.3:18)
+
+=== Dijagram slijeda kreiranje ===
+[[Image:]]
+
+<center>Slika 2.6:19 Dijagram slijeda za kreiranje kolegija</center>
+
+
+=== ControllerKreiranjeKolegija ===
+include 'model/model_kolegij.php'; include 'model/tablice.php';
+
+class ControllerKreiranje
+
+{
+
+public static function kreiranje($naz,$id)
+
+{
+
+$kolegij = new Kolegij();
+
+<nowiki>if($kolegij->getId($id, $naz) !=false) echo '<script type="text/javascript"> alert("Vec ste kreirali kolegij takvog naziva") </script>' ;</nowiki>
+
+else
+
+{
+
+$kolegij->insert ($id, $naz);
+
+$i= $kolegij->getId($id, $naz);
+
+ $table = New Tablice($naz, $i);
+
+$table->kreiraj();
+
+}
+
+}
+
+
+public static function brisanje($naz,$id)
+
+{
+
+$kolegij = new Kolegij();
+
+$kolegij->delete($id);
+
+ $table = New Tablice($naz, $id);
+
+$table->brisi();
+
+}
+
+}
+
+# 
+## 
+### <center>Kôd – ControllerKreiranjeKolegija</center>
+
+Controller proslijeđene parametre, spomenute u poglavlju 2.3 ($id koji predstavlja Id logiranog korisnika i $naz koji predstavlja uneseni željeni naziv kolegija), ako takav kolegij već ne postoji, šalje funkcijama klase modela Kolegij i Tablice. Klase nadalje prosljeđuju svoje upite prema modelu klaese Baza. 
+
+$kolegij->insert ($id, $naz);
+
+Nakon što je u tablicu Baze podataka Kolegiji unesen novi kolegij, pozvana funkcija klase Kolegij $i= $kolegij->getId($id, $naz); vraća ID novonastalog kolegija. Dalje klasi Tablice proslijeđuju novi parametri: 
+
+ $table = New Tablice($naz, $i);
+
+$table->kreiraj();
+
+
+=== ModelTablice ===
+class Tablice
+
+{
+
+private $grupe;
+
+private $ispit;
+
+private $kolokvij;
+
+private $studenti;
+
+
+public function __construct ($naz, $id)
+
+{
+
+$this->grupe = $id."gp";
+
+$this->ispit = $id."ispit";
+
+$this->kolokvij = $id."kol";
+
+$this->studenti = $id."_".$naz;
+
+}
+
+public function kreiraj()
+
+{ 
+
+ $db = new Db();
+
+$sql ="CREATE TABLE IF NOT EXISTS `".$this->studenti."` (`br` int(10) NOT NULL AUTO_INCREMENT,
+
+`JMBAG` varchar(255) NOT NULL,`Ime` varchar(255) NOT NULL,`Prezime` varchar(255) NOT NULL,
+
+`Grupa` varchar(255) NOT NULL,`Izostanci` int(10) unsigned NOT NULL DEFAULT '0',
+
+`Testovi` int(10) unsigned NOT NULL DEFAULT '0',`Bodovi` int(10) NOT NULL DEFAULT '0',
+
+ `Izlazak` int(10) NOT NULL DEFAULT '0',`Ocjena` int(10) NOT NULL ,
+
+ `Datum` date NOT NULL , PRIMARY KEY (`br`), UNIQUE KEY (`JMBAG`))";
+
+<nowiki>if(!$result = $db->query($sql)) die('There was an error running the query [' . $db->error . ']');</nowiki>
+
+
+$sql ="CREATE TABLE IF NOT EXISTS `".$this->kolokvij."` (`br` int(10) NOT NULL AUTO_INCREMENT,
+
+`JMBAG` varchar(255) NOT NULL,`Bodovi` int(10) unsigned NOT NULL DEFAULT '0',
+
+`Pravo` char(2) DEFAULT 'Ne', PRIMARY KEY (`br`), UNIQUE KEY (`JMBAG`))";
+
+<nowiki>if(!$result = $db->query($sql)) die('There was an error running the query [' . $db->error . ']');</nowiki>
+
+
+$sql ="CREATE TABLE IF NOT EXISTS `".$this->ispit."` (`br` int(10) NOT NULL AUTO_INCREMENT,
+
+`JMBAG` varchar(255) NOT NULL,`Pravo` char(2) DEFAULT 'Ne', PRIMARY KEY (`br`), UNIQUE KEY (`JMBAG`))";
+
+<nowiki>if(!$result = $db->query($sql)) die('There was an error running the query [' . $db->error . ']');</nowiki>
+
+
+$sql ="CREATE TABLE IF NOT EXISTS `".$this->grupe."` (`br` int(10) NOT NULL AUTO_INCREMENT,
+
+`JMBAG` varchar(255) NOT NULL,`Grupa` int(10) NOT NULL, `Dvorana` int(10) NOT NULL,
+
+ `Termin` varchar(20) NOT NULL, PRIMARY KEY (`br`), UNIQUE KEY (`JMBAG`))";
+
+ <nowiki>if(!$result = $db->query($sql)) die('There was an error running the query [' . $db->error . ']');</nowiki>
+
+}
+
+public function brisi()
+
+{
+
+$db = new Db();
+
+$sql= "DROP TABLE IF EXISTS ".$this->studenti;
+
+$db->query($sql);
+
+$sql= "DROP TABLE IF EXISTS ".$this->kolokvij;
+
+$db->query($sql);
+
+$sql ="DROP TABLE IF EXISTS ".$this->ispit;
+
+$db->query($sql); 
+
+$sql = "DROP TABLE IF EXISTS ".$this->grupe;
+
+$db->query($sql); 
+
+}
+
+}
+
+# 
+## 
+### <center>Kôd – ModelTablice</center>
+
+Klasa Tablice kreira nazive novih tablica baze povezanih uz kolegij. Svakoj tablici dodjeljuje jedinstveno ime, a prefiks svakom nazivu je ID kolegija iz tablice kolegiji
+
+$this->grupe = $id."gp";
+
+$this->ispit = $id."ispit";
+
+$this->kolokvij = $id."kol";
+
+$this->studenti = $id."_".$naz;
+
+Kao što je vidljivo , na sličan način se vrši i brisanje kolegija.
+
+
+''MySQL has no limit on the number of tables. The underlying file system may have a limit on the number of files that represent tables. Individual storage engines may impose engine-specific constraints.&nbsp;'''InnoDB'''&nbsp;permits up to 4 billion tables.( [https://dev.mysql.com/doc/refman/5.5/en/database-count-limit.html https://dev.mysql.com/doc/refman/5.5/en/database-count-limit.html] )''
+
+''Inode UsageInode Limits''
+
+''An inode is a data structure used to keep information about a file on your hosting account. The number of inodes indicates the number of files and folders you have. This includes everything on your account, emails, files, folders, anything you store on the server.''
+
+''However, once the account passes the 100,000 inode threshold it will no longer be included in our weekly backups. If the account exceeds 250,000 inodes then it will be in violation of our Acceptable Use Policy and may be flagged for review and/or suspension.''
+
+''Inode violations can include:''
+
+''Creation and deletion large numbers of files on a regular basis.''
+
+''Causing file system damage.''
+
+''Exceeding 250,000 inodes.''
+
+Sada možemo otvoriti neki kolegij iz liste kreiranih kolegija. To omogućava javascript funkcija onclick=loadit(this) koja poziva stranicu“view“ u kojoj su definirani parametri za stavke kolegija
+
+(unos studenata, evidencija, prijava kolokvija, prijava ispita, grupiranje za ispit) čiji je prikaz ostvaren preko
+
+stranice „kolegij“ posredstvom javascript funkcija i css postavki. 
+
+
+== Pridruživanje studenata kolegiju ==
+Kao što je u zahtjevima korisnika definirano studente možemo dodavati učitavanjem Xml datoteke. Na sličan način dodajemo studente određene studijske grupe, uz prethodan odabir studijske grupe iz padajućeg izbornika. Studente je moguće dodavati i pojedinačno, te unesene podatke ispravljati ili brisati. Matični broj studenta je identifikacijski strani ključ svim pripadajućim tablicama kolegija u bazi podataka, što onemogućava višestruko dodavanje istog studenta u isti kolegij, ujedno to je i jedino obavezno ispunjeno polje. Ostale podatke vezane uz polje (kao i samo polje) je moguće editirati. U ovoj listi je moguće mijenjati broj izostanaka i testova za one studente koji su naknadno na neki način odradili dug prema kolegiju. Listu studenata je moguće pretraživati raznim naprednim metodama zahvaljujući funkcionalnosti ugrađene jqGrid kontrole. 
+
+[[Image:]]
+
+<center>Slika 4:20 primjer tablice generirane pomoću jqGrid kontrole</center>
+
+
+[[Image:]]
+
+<center>Slika 2.7:21 Odabir Xml datoteke</center>
+
+Nakon odabira datoteke i potvrde “Submit” pojavljuje se tablica popunjena podatcima o studentima
+
+
+=== Dijagram aktivnosti za dodavanje studenata kolegiju ===
+<center>[[Image:]]</center>
+
+<center>Slika 2.7:22 Dijagram aktivnosti za dodavanje studenata kolegiju</center>
+
+
+=== ControllerView ===
+<nowiki><?php</nowiki>
+
+include 'grid_postavke.php'; 
+
+include 'controller_upload_file.php';
+
+include '../model/model_kolokvij.php';
+
+include '../model/model_ispit.php';
+
+include '../model/model_grupiranje.php';
+
+class View
+
+{
+
+public $tabl;
+
+public $tablica;
+
+public $adresa;
+
+public $upload;
+
+public $kolokvij;
+
+public $ispit;
+
+public $grupe;
+
+public function __construct ($adresa)
+
+{
+
+<nowiki>$this->tabl = $_GET['tablica']; </nowiki>
+
+$this->tablica = New Grid();
+
+$this->adresa = $adresa;
+
+$this->upload = New Upload();
+
+$this->kolokvij = New Kolokvij();
+
+$this->ispit = New Ispit();
+
+$this->grupe = New IspitneGrupe();
+
+}
+
+ public function invoke()
+
+{ 
+
+if ($this->tabl == 'kolegij')
+
+{ <nowiki>if (isset ($_POST['submit'])){</nowiki>
+
+<nowiki>$xml= new SimpleXMLElement($_FILES["file"]["tmp_name"], NULL, true);</nowiki>
+
+<nowiki>$this->upload->uplKolegij($xml,$_GET['id']."_".$_GET['ime'],$_POST['gr']);</nowiki>}
+
+<nowiki>$prikaz = $this->tablica->pregledStudenti($_GET['id']."_".$_GET['ime'], $_GET['ime']);</nowiki>
+
+$adress = $this->adresa;
+
+ include '../view/grid.php';
+
+ <nowiki>echo '</br></br>';</nowiki>
+
+ include '../view/forma_upload.php';
+
+}
+
+else if ($this->tabl == 'kolokvij')
+
+{ <nowiki>if (isset ($_POST['submit'])){</nowiki>
+
+<nowiki>$xml= new SimpleXMLElement($_FILES["file"]["tmp_name"], NULL, true);</nowiki>
+
+<nowiki>$this->upload->upl($xml,$_GET['id']."kol");</nowiki>
+
+} 
+
+ <nowiki>if(isset($_POST['iz']) and isset($_POST['ts'])){</nowiki>
+
+<nowiki>$this->kolokvij->SetPravo($_GET['id']."kol",$_GET['id']."_".$_GET['ime'],$_POST['iz'],$_POST['ts'] );</nowiki>
+
+}
+
+ <nowiki>if(isset($_POST['sub'])){</nowiki>
+
+<nowiki>$this->kolokvij->saveBodovi($_GET['id']."kol",$_GET['id']."_".$_GET['ime'] );</nowiki>
+
+}
+
+<nowiki>$prikaz = $this->tablica->pregledKolokvij($_GET['id'], $_GET['ime']);</nowiki>
+
+$adress = $this->adresa;
+
+ include '../view/grid.php';
+
+ <nowiki>echo '</br></br>';</nowiki>
+
+ include '../view/forma_upload.php';
+
+include '../view/izostanci-testovi.php';
+
+}
+
+
+ else if ($this->tabl == 'ispit')
+
+{ <nowiki>if (isset ($_POST['submit'])){</nowiki>
+
+<nowiki>$xml= new SimpleXMLElement($_FILES["file"]["tmp_name"], NULL, true);</nowiki>
+
+<nowiki>$this->upload->upl($xml,$_GET['id']."ispit");</nowiki>
+
+}
+
+ <nowiki>if(isset($_POST['izostanci'])){</nowiki>
+
+<nowiki>$this->ispit->setPravo($_GET['id']."ispit",$_GET['id']."_".$_GET['ime'],$_POST['izostanci']);</nowiki>
+
+}
+
+<nowiki>$prikaz = $this->tablica->pregledIspit($_GET['id']."_".$_GET['ime'], $_GET['id']."ispit");</nowiki>
+
+$tab = $this->tabl;
+
+$adress = $this->adresa;
+
+ include '../view/grid.php';
+
+//include '../view/grupiranje.php';
+
+ include '../view/forma_upload.php';
+
+}
+
+
+ else if ($this->tabl == 'grupe')
+
+{ 
+
+ <nowiki>if(isset($_POST['pismeni'])){</nowiki>
+
+<nowiki>$this->grupe->grupiranjePismeni($_GET['id']."ispit",$_GET['id']."_".$_GET['ime'],$_GET['id']."gp");</nowiki>
+
+} 
+
+<nowiki> if(isset($_POST['usmeni'])){</nowiki>
+
+<nowiki>$this->grupe->grupiranjeUsmeni($_GET['id']."ispit",$_GET['id']."_".$_GET['ime'],$_GET['id']."gp");</nowiki>
+
+} 
+
+ <nowiki>if(isset($_POST['subm'])){</nowiki>
+
+<nowiki>if(isset($_POST['brisi'])) $this->ispit->brisiBodove($_GET['id']."_".$_GET['ime']);</nowiki>
+
+ <nowiki>$this->ispit->brisiIspitniRok($_GET['id']."ispit",$_GET['id']."gp");</nowiki>
+
+}
+
+<nowiki>$prikaz = $this->tablica->grupiranjeIspit($_GET['id']."_".$_GET['ime'], $_GET['id']."gp");</nowiki>
+
+<nowiki>$prik = $this->tablica->pregledRezervacije($_GET['korisnik'],$_GET['ime']);</nowiki>
+
+$tab = $this->tabl;
+
+$adress = $this->adresa;
+
+ <nowiki>$korisnik = $_GET['korisnik'];</nowiki>
+
+<nowiki>$ime =$_GET['ime'];</nowiki>
+
+include '../view/grid.php';
+
+include '../view/ispitne_grupe.php'; 
+
+//include '../view/grupiranje.php';
+
+include '../view/dvorane.php';
+
+}
+
+}
+
+}
+
+<nowiki>$adr="../controller/grid_view.php?id=".$_GET['id']."&ime=".$_GET['ime']."&korisnik=".$_GET['korisnik']."&tablica=".$_GET['tablica'];</nowiki>
+
+$prikazi = New View($adr);
+
+$prikazi->invoke();
+
+?>
+
+# 
+## 
+### <center>Kôd – ControllerView </center>
+
+ControllerView poziva druge klase i njihove funkcije u ovisnosti o otvorenoj stavci kolegija i akcijama iz html formi. Prilikom pridruživanja studenata kolegiju aktivne funkcionalnosti su uokvirene punom linijom. Ako su studenti dodani iz Xml datoteke, poziva se klasa ControllerUpload. Pojedinačno dodavanje studenata omogućava sama jqGrid kontrola (ako postavke to dopuštaju, o ćemu će riječi biti kasnije).
+
+Preko URL putanje je definiran naziv kolegija, korisnik i tablica pregleda stavki kolegija koja se nanovo nakon akcije proslijeđuje controlleru, kao i akcije iz HTML formi.
+
+
+=== ControllerUpload ===
+[[Image:]]
+
+<center>Slika 2.7:23 Kod ControllerUpload klase</center>
+
+Xml datoteka za učitavanje mora imati sljedeću strukturu, odnosno u drugom stupcu koji odgovara matričnom prvom stupcu mora se nalaziti JMBAG studenta, u sljedećem ime, pa prezime i eventualno studijska grupa. Ostali stupci nisu potrebni. 
+
+<center>[[Image:]]</center>
+
+<center>Slika 2.7:24 Izgled Xml dokumenta</center>
+
+
+=== Model: Baza ===
+<center>[[Image:]]</center>
+
+<center>Slika 2.7:25 Kod modela Baza</center>
+
+=== ControllerGrid ===
+<center>[[Image:]]</center>
+
+<center>Slika 2.7:26 Osnovvni kod ControllerGrid klase</center>
+
+Komunicira s bazom definira postavke preglednika preko preuzete kontrole jqGrid, implementirane u projekt. 
+
+O postavkama ćemo naknadno. 
+
+=== Model Studenti ===
+include 'baza.php';
+
+class Studenti
+
+{
+
+protected $br;
+
+protected $JMBAG;
+
+protected $Ime;
+
+protected $Prezime;
+
+protected $Grupa;
+
+protected $Izostanci;
+
+protected $Testovi;
+
+
+function __construct($inBr=null, $inJMBAG=null, $inIme=null,$inPrezime=null, $inGrupa=null, $inIzostanci=null, $inTestovi=null)
+
+{
+
+//mogućnost null parametriziranja, kako ne bismo morali navoditi sve parametre konstruktora..poziv sa praznim zagradama
+
+
+$this->br = $inBr;
+
+
+$this->JMBAG = $inJMBAG;
+
+
+if (!empty($inIme))
+
+{
+
+$this->Ime = $inIme;
+
+}
+
+if (!empty($inPrezime))
+
+{
+
+$this->Prezime = $inPrezime;
+
+}
+
+if (!empty($inGrupa))
+
+{
+
+$this->Grupa = $inGrupa;
+
+}
+
+//deafult value vidi kao null i ostavlja prazno, zato maknemo
+
+$this->Izostanci = $inIzostanci;
+
+
+$this->Testovi = $inTestovi;
+
+
+}
+
+public function GetStudenti($naz)
+
+{
+
+$sql = "SELECT * FROM ".$naz." ORDER BY Prezime " ;
+
+$db = new Db(); 
+
+$query = $db -> query($sql);
+
+if ( count($query) > 0) {
+
+$postArray = array();
+
+foreach ($query as $row)
+
+{
+
+<nowiki>$myStudenti = new Studenti($row['br'], $row["JMBAG"], $row['Ime'], $row['Prezime'], $row['Grupa'], $row['Izostanci'], $row['Testovi']);</nowiki>
+
+array_push($postArray, $myStudenti);
+
+}
+
+return $postArray;
+
+}
+
+} 
+
+
+[[Image:]]
+
+<center>Slika 2.7:27 Kod klase modela Studenti</center>
+
+=== ViewGrid ===
+Predložak za sve prikaze koji uključuju jqGrid
+
+
+[[Image:]]
+
+<center>Slika 2.7:28 Grid predložak View modea</center>
+
+
+=== ViewFormaUpload ===
+<center>[[Image:]]</center>
+
+<center>Slika 2.7:29 Kod predloška forme za upload</center>
+
+
+== Evidencija ==
+Evidencija testova i izostanaka sadrži listu studenata uz dva dodatna stupca: „izostanci“ i „testovi“ koji sadrže radio button za čekiranje. Na dnu liste se nalazi dugme za potvrdu unosa. Svaki čekirani unos potvrdom inkrementira pripadajući broj u glavnoj tablici kolegija.
+
+
+[[Image:]]
+
+<center>Slika 2.8:30 Prikaz sučelja Evidencija</center>
+
+=== Dijagram Slijeda Evidencija ===
+[[Image:]]
+
+<center>Slika 2.8:31 Dijagram slijeda evidencije</center>
+
+
+=== Controller Evidencija Kod ===
+<center>[[Image:]]</center>
+
+<center>Slika 2.8:32 Kod klase ControllerEvidencija</center>
+
+=== Kod ViewEvidencija ===
+<center>[[Image:]]</center>
+
+<center>Slika 2.8:33 Kod View modela Evidencija</center>
+
+
+== PrijavaKolokvija ==
+Na sličan način na koji se studenti mogu pridružiti kolegiju, pridružuju se i listi studenata koji su prijavili kolokvij. Pojedinačno se studenti mogu dodati isklučivo unosom matičnog broja studenta. Sustav provjerava postoji li student sa odgovarajućim matičnim brojem u listi studenata koji su upisali kolegij.Ako takav student (broj) ne postoji, lista će ostati nepromijenjena. Odjava se vrši klikom na retke studenta koji žele odjaviti i koša.Nakon unosa studenata u padajućem izborniku definiramo minimalni broj riješenih testova i maksimalni broj izostanaka koji odobravaju studentu polaganje kolokvija.
+
+Nakon potvrde lista studenata sa pravom pristupa je izmijenjena. Postavljena početna vrijednost „Ne“ je izmijenjena u „Da“ onim studentima koji su stekli pravo pristupa. Ako želimo promijeniti uvjete pristupa, najjednostavnije je isprazniti tablicu (select all, koš za smeće) i unijeti ponovo studente i nove uvjete, iako uvjete možemo mijenjati i za svaki pojedinačni slučaj (klikom na odgovarajuće polje stupca „Pravo“).
+
+U tablicu je moguće direktno unijeti broj bodova stečen na kolokviju. Bodovi uneseni u kolokvij se ne prikazuju u glavnoj tablici. Nakon kolokvija, sadržaj pripadajuće tablice se prazni, a osvojeni bodovi bivaju upisani u glavnu tablicu kolegija. Prazna tablica omogućava organiziranje novog kolokvija, pod eventualno drugačijim uvjetima pristupa, a osvojeni bodovi se pribrajaju bodovima u glavnoj tablici, prilikom novog pražnjenja tablice.
+
+
+[[Image:]]
+
+<center>Slika 2.9:34 Prikaz sučelja prijave kolokvija prije definiranja uvjeta pristupanja</center>
+
+Na sličan način na koji smo iz XML datoteke pridružili studente kolegiju, tablici pripremljenoj za kolokvij smo pridružili studente koji su prijavili kolokvij. Sada unosimo uvjete po kojima studenti stječu pravo na pristup kolokviju. 
+
+[[Image:]]
+
+<center>Slika 2.9:35 Prikaz tablice kolokvija nakon postavljenih uvjeta pristupanja</center>
+
+
+Nakon što smo unijeli uvijete za pristup kolokviju, vidimo izlist koji može grupirati studente u skupine onih koji su stekli pravo pristupa kolokviju i one koji nisu. Možemo ih grupirati na razne načine. 
+
+<center>[[Image:]]</center>
+
+Osvojene bodove na kolokviju unosimo ručno. Nakon završetka možemo bodove pohraniti u glavnu tablicu kolegija, a pomoćnu tablicu namijenjenu upravljanju kolokvijem isprazniti. Na taj način oslobađamo prostor za novi kolokvij,a novoostvareni bodovi se nakon brisanja tablice pridodaju već osvojenim bodovima pohranjenima u glavnoj tablici. 
+
+[[Image:]]
+
+Klasa Kolokvij naslijeđuje klasu Student I poziva njenu funkciju :UpdateBodovi(), zatim prazni pomoćnu tablicu
+
+Klasa Student:
+
+public function updateBodovi($naz,$bodovi,$jmbg){
+
+$sql="UPDATE `". $naz. "` SET Bodovi = Bodovi + ". $bodovi. " WHERE `JMBAG`=". $jmbg;
+
+$db = new Db();
+
+$query = $db -> query($sql)or die ('Cannot process SQL count totals query Error: ' . $db->error());
+
+
+}
+
+== Prijava Ispita ==
+Prijava ispita se odvija na sličan način kao i prijava kolokvija. Pravo pristupa ispitu i pravo na potpis definira broj izostanaka (odabran iz padajućeg izbornika). Odjava ispita se vrši odabirom studenta i ikone koša.U ovoj listi nije moguće unijeti bodove, konačnu ocjenu ni datum unosa ocjene, ona služi za definiranje konačne liste studenata koji su prijavili ispit.
+
+Prilikom definiranja prava pristupa, studentima koji su stekli pravo se inkrementira broj izlazaka u glavnoj tablici, stoga je praktično odjaviti ispit prije definiranja prava (iako se uz male izmjene ta funkcionalnost može prilagoditi želji korisnika). Ostale složene funkcionalnosti vezane u ispit nalaze se u stavci Grupiranje, kojoj će biti proslijeđena lista studenata koji su prijavili i ostvarili pravo na polaganje ispita, prilikom definiranja ostalih stavki grupiranja.
+
+[[Image:]]
+
+
+Na popisu studenata možemo uočiti da postoje studenti koji nisu ostvarili pravo na pristup kolokviju, ali jesu na potpis i pristup ispitu, zbog drugačijih uvijeta koji smo na sličan način postavili za dobivanje potpisa. 
+
+== Odjava ispta ==
+Potrebno je odabrati studente koji su pravovremeno odjavili ispit i kliknuti na oznaku koša za smeće, kako se njihov broj pristupa ispitu ne bi inkrementirao što se događa prilikom definiranja prava pristupa ispitu . 
+
+[[Image:]]
+
+public function SetPravo($ispit,$naz,$iz){
+
+$rs=$this->GetIspit($ispit,$naz);
+
+if (is_array($rs)){
+
+foreach ($rs as $row){
+
+<nowiki>if ($row->Izostanci <= $iz and $row->Ocjena < 2 ) $this->updatePravo($ispit,$row->JMBAG);</nowiki>
+
+parent::updateIzlazak($naz,$row->JMBAG);
+
+}}}
+
+== Grupiranje ==
+Grupiranje u ispitne grupe se vrši na dva načina, ovisno o tome radi li se o pismenom ili usmenom ispitu. Studenti se ne unose iz Xml datoteke, nego se preuzimaju podatci iz tablice „Ispit“. Ukupan broj studenata u tablici grupiranja je umanjen za broj onih koji nemaju pravo potpisa i ako je riječ o pismenom ispitu, za broj onih koji su već stekli dovoljno bodova za pristup usmenom ispitu, a ako je riječ o usmenom ispitu, za broj onih koji nemaju dovoljno bodova za pristup. Ako postavimo min broj bodova (u pismenom ispitu) na broj veći od onog kojeg je moguće ostvariti, u listi će se pojaviti svi studenti sa pravom pristupa, potom možemo pojedinačno izostaviti one koji su zadovoljni osvojenim bodovima koji im omogućavaju pristup usmenom ispitu. Prilikom grupiranja studenata za usmeni ispit, konačnom listom će biti obuhvaćeni svi sudenti sa pravom pristupa i dovoljnim brojem bodova iz pismenog ispita (makar prilikom grupiranja za pismeni iz gore navedenih razloga budu izostavljeni). U tablicama grupiranja je moguće unositi konačne bodove, ocjene i datum unosa. Tablica je postavljena na grupiranje po ostvarenim bodovima, ali se proizvoljno može odabrati način grupiranja podataka. Valja napomenuti da stupac grupe odgovara ispitnim, a ne studijskim grupama i da grupiranje u padajućem izborniku odgovara načinu na koji je moguće organizirati prikaz, dok se razvrstavanje studenata u ispitne grupe odvija putem formi.
+
+
+<center>[[Image:]]</center>
+
+<center>Slika 4:36 Forma za kreiranje ispitnih grupa</center>
+
+
+* Broj studenata po grupi odgovara maksimalnom broju studenata po ispitnoj grupi.
+* Minimalni broj bodova (osvojen na kolokvijima) koji studenta oslobađa pismenog ispita, odnosno minimalan broj bodova koji omogućava pristup usmenom ispitu.
+* Broj potrebnih dvorana odgovara broju dvorana koje stoje na raspolaganju za pismeni ispit, odnosno broj dvorane (jedne) u kojoj će biti održan usmeni ispit
+* Trajanje ispita se unosi u minutama (npr. 48, 167, 60…)
+* Vrijeme početka ispita prvih grupa po dvoranama : sat (bez nule), dvotočka, minute.
+
+[[Image:]]
+
+<center>Slika 4:37 Grupiranje za pismeni ispit</center>
+
+Klasa modela IspitneGrupe sadrži dvije pomoćne funkcije : 
+
+hoursToMinutes($hours) koja uneseno vrijeme početka ispita određene grupe pretvara u minute za potrebe funkcije grupiranja
+
+minutesToHours($minutes) koja u svrhu izlista vremenskog rasporeda grupa pretvara unesene minute u sate.
+
+Funkcija grupiranja za pismeni ispit:
+
+public function grupiranjePismeni($ispit, $naz, $gp){
+
+$conn= New Db();
+
+<nowiki>$poc=$this->hoursToMinutes($_POST['vrij']);</nowiki>
+
+<nowiki>$bod=$_POST['bod'];</nowiki>
+
+$conn->query("TRUNCATE TABLE ".$gp);
+
+$rs = $conn->query("SELECT * FROM ".$ispit."
+
+<nowiki>INNER JOIN ".$naz." ON ( (`".$ispit."`.JMBAG) = ( `".$naz."`.JMBAG ) ) WHERE (`Bodovi`< '$bod' and `".$ispit."`.Pravo ='Da')ORDER BY RAND()") or die ('Cannot process SQL count totals query'); </nowiki>
+
+ if($rs->num_rows > 0) 
+
+ { $num_rows = $rs->num_rows;
+
+ <nowiki>$group = ceil($num_rows/$_POST['bs']);</nowiki>
+
+ $b=0;
+
+ while($row = $rs->fetch_assoc()) 
+
+ { 
+
+<nowiki> $j = $row['JMBAG'];</nowiki>
+
+ $ab=fmod($b,$group) + 1 ;
+
+<nowiki> $cd = fmod($ab,$_POST['dvor'])+1; </nowiki>
+
+<nowiki> $pocet = $poc + $_POST['min'] * (ceil($ab/$_POST['dvor']) -1);</nowiki>
+
+<nowiki> $kraj=$this->minutesToHours($pocet + $_POST['min']);</nowiki>
+
+ $termin=$this->minutesToHours($pocet)." - ".$kraj;
+
+<nowiki>// echo $row['JMBAG']."..grupa-".$ab."..dvorana-".$cd.".termin-".$this->minutesToHours($pocet)."---".$kraj."<br>";</nowiki>
+
+ $b=$b+1;
+
+ $conn->query("INSERT INTO ".$gp." (JMBAG, Grupa, Dvorana, Termin) VALUES ('$j','$ab','$cd','$termin')");
+
+# 
+## <center>Kôd 4.10.1 – Funkcija grupiranja za pismeni ispit</center>
+
+Tumačenje koda:
+
+Funkcija prima parametre: $ispit (odgovara nazivu tablice ispit u bazi podataka), $naz (odgovara nazivu glavne tablice kolegija u bazi podataka sa podatcima o studentima), $gp(odgovara nazivu pomoćne tablice grupe vezane uz kolegij u bazi podataka). Vrijednost varijable $poc odgovara unesenoj vrijednosti vremena početka ispita, pretvorenoj pomoću pomoćne funkcije u minute. Vrijednost $bod odgovara unesenoj vreijednosti minimalnog boda koji studenta oslobađa od pismenog ispita.
+
+Prije početka grupiranja, tablica sa sadržajem prethodnog grupiranja se prazni: 
+
+$conn->query("TRUNCATE TABLE ".$gp). Funkcija HoursToMinutes() pretvara uneseno vrijeme početka ispita u minute na način da broj ispred dvotočke pomnoži sa 60 i pridoda mu broj iza dvotočke. SQL naredbom se iz tablice s popisom svih studenata pridruženih kolegiju odaberu oni studenti koji su prisutni i u tablici Ispit, među kojima se zatim nasumično izdvoje oni koji imaju pravo pristupa ispitu i koji imaju nedovoljan broj već osvojenih bodova stečenih na kolokviju ili prethodnom pismenom ispitu. (Prilikom selektiranja studenata za usmeni ispit biraju se oni koji imaju dovoljan broj stečenih bodova za pristup usmenom ispitu(vidi Kôd 5.10.2)).
+
+$rs = $conn->query("SELECT * FROM ".$ispit."
+
+<nowiki>INNER JOIN ".$naz." ON ( (`".$ispit."`.JMBAG) = ( `".$naz."`.JMBAG ) ) WHERE (`Bodovi`< '$bod' and `".$ispit."`.Pravo ='Da')ORDER BY RAND()") or die ('Cannot process SQL count totals query'); </nowiki>
+
+Broj prebrojenih studenata koji su zadovoljili spomenute uvijete ( $num_rows = $rs->num_rows;) se dijeli za zadanim brojem studenata po grupi. Uzimamo zaokruženu veću vrijednost, odnosno prirodni broj koji je veći ili jednak dobivenom rezultatu ( <nowiki>$group = ceil($num_rows/$_POST['bs']);</nowiki> ). Time smo dobije broj grupa koje je potrebno razvrstati po terminima i dvoranama. (Kada studente grupiramo za usmeni ispit oni se raspoređuju u istu dvoranu, a zadani broj predstavlja broj dvorane). Svakom studentu while($row = $rs->fetch_assoc()… (iz liste kreirane nasumičnim rasporedom „ORDER BY RAND()" ) dodijeljujemo vrijednost brojača $b. Vrijednost $j odgovara matičnom broju studenta iz liste . Vrijednost $ab predstavlja broj grupe u koju je student razvrstan i odgovara vrijednosti brojača po modulu ukupnog broja grupa, uvećanoj za 1, kako bismo izbjegli vrijednost 0 ( $ab=fmod($b,$group) + 1; ). Vrijednost $cd odgovara broju dvorane koja je dodijeljena određenoj grupi, odnosno broj tekuće grupe po modulu ukupnog broja dvorana uvećan za 1 : <nowiki>$cd = fmod($ab,$_POST['dvor'])+1;.</nowiki>
+
+Određivanje početka i kraja ispitnog termina određene grupe se izvodi na slijedeći način: 
+
+<nowiki>$pocet = $poc + $_POST['min'] * (ceil($ab/$_POST['dvor']) -1);</nowiki>
+
+Početak je suma unesenog početka (pretvorenog u minute) i vremena trajanja pomnoženog sa zaokruženom vrijednošću najbližeg većeg ili jednakog količniku broja tekuće grupe i ukupnog broja dvorana, umanjenog za 1. Na taj način će sve grupe čiji je broj manji ili jednak ukupnom broj dvorana imati vrijeme početka jednako unesenom vremenu početka jer će za njih vrijednost „ <nowiki>ceil($ab/$_POST['dvor'])-1“ </nowiki>biti jednaka nuli. Dok će primjerice vrijednost početka ispita sedme grupe u ukupno tri dvorane odgovarati unesenom vremenu početka uvećanom za vrijeme trajanja pomnoženim s dva. Vrijeme kraja je dobiveni početak uvećan za trjanje.
+
+Prvi sudent iz prve ispitne grupe ima pridruženi zadani početak ispita npr. 9 : 00, kraj ispita je uvećan za minute trajanja ispita. Vrijednost vremena kraja ispita određene grupe se dobije pomoću funkcije minutesToHours() koja vraća vrijeme kraja (sati su cjelobrojna vrijednost dobivena dijeljenjem sa 60 i minute koje su zapravo ostatak pri dijeljenju, odnosno minute po modulu 60). Prilikom grupiranja za usmeni ispit sljedeći student će pripadati sljedećoj grupi, a vrijeme početka njegovog ispita odgovara vremenu završetku ispita prethodnog studenta jer se svi ispiti održavaju u jednoj istoj dvorani, kojoj je unesen broj koji služi jedino u svrhu obavijesti. Svaki student će na usmenom ispitu imati ispitnu grupu koja je višekratnik ukupnog broja dvorana ceil($ab/ 1) -1 = $ab -1. Broj grupe umanjen za jedan pomnožen sa minutama trajanja ispita označava minute početka, a početak uvećan za trajanje označava kraj njegovog ispita
+
+<nowiki>$pocet =$poc + $_POST['min'] * ($ab -1); </nowiki>(vidi Kôd 5.10.2)
+
+Funkcija grupiranja za usmeni ispit:
+
+public function grupiranjeUsmeni($ispit, $naz, $gp){
+
+$conn= New Db();
+
+<nowiki>$poc=$this->hoursToMinutes($_POST['vrij']);</nowiki>
+
+<nowiki>$bod=$_POST['bod'];</nowiki>
+
+$conn->query("TRUNCATE TABLE ".$gp);
+
+$rs = $conn->query("SELECT * FROM ".$ispit." INNER JOIN ".$naz." ON ( (`".$ispit."`.JMBAG) = ( `".$naz."`.JMBAG ) ) WHERE (`Bodovi`>= '$bod' and `".$ispit."`.Pravo ='Da')ORDER BY RAND()") or die ('Cannot process SQL count totals query');
+
+ if($rs->num_rows > 0) 
+
+ { $num_rows = $rs->num_rows;
+
+ <nowiki>$group = ceil($num_rows/$_POST['bs']);</nowiki>
+
+ $b=0;
+
+ while($row = $rs->fetch_assoc()) 
+
+ { 
+
+<nowiki> $j = $row['JMBAG'];</nowiki>
+
+ $ab=fmod($b,$group) + 1 ;
+
+ $cd = <nowiki>$_POST['dvor']; </nowiki>
+
+<nowiki> $pocet =$poc + $_POST['min'] * ($ab -1);</nowiki>
+
+<nowiki> $kraj=$this->minutesToHours($pocet + $_POST['min']);</nowiki>
+
+ $termin=$this->minutesToHours($pocet)." - ".$kraj;
+
+<nowiki> //echo $row['JMBAG']."..grupa-".$ab."..dvorana-".$cd.".termin-".$this->minutesToHours($pocet)."---".$kraj."<br>";</nowiki>
+
+ $b=$b+1;
+
+ $conn->query("INSERT INTO ".$gp." (JMBAG, Grupa, Dvorana, Termin) VALUES ('$j','$ab','$cd','$termin')");
+
+
+ } 
+
+} }
+
+# 
+## <center>Kôd 4.10.2 – Funkcija grupiranja za usmeni ispit</center>
+
+Prikaz tablice baze podataka razvrstanih studenata po grupama i terminima za usmeni ispit
+
+<center>[[Image:]]</center>
+
+<center>Slika 4:38 Tablica grupiranja za usmeni ispit u bazi podataka</center>
+
+Prikaz tablice liste razvrstanih studenata po grupama, terminima i dvoranama za pismeni ispit
+
+
+<center>[[Image:]]</center>
+
+<center>Slika 4:39 Prikaz grupiranja za pismeni ispit</center>
+
+
+U prikazanoj tablici je moguće unositi bodove stečene na ispitu, unijeti ocjenu i datum unosa ocjene. U sličnoj tablici za usmeni ispit, bit će prikazani i oni studenti koji nisu prisustvovali pismenom ispitu, ali imaju dovoljan broj bodova za pristup ostvarenih putem kolokvija.
+
+Nakon završetka ispitnog roka, moguće je obrisati stečene bodove koji nisu doveli do zaključivanja konačne ocjene iz kolegija.
+
+
+[[Image:]]
+
+
+Definiramo broj studenata u grupi, broj osvojenih bodova na kolokviju koji dopuštaju prijavu ispita (postavljeno na 0, tako da svi studenti s pravom na potpis mogu pristupiti ispitu), broj potrebnih dvorana (na raspolaganju), trajanje ispita u minutama (uključujući pauzu između grupa) I vrijeme početka ispita u obliku zapisa kakav je naveden za primjer. 
+
+[[Image:]]
+
+
+Vidimo listu razvrstanih studenata u grupe, odnosno dvorane i pripadajuće termine. Možemo unositi/editirati bodove (ukoliko je npr. student pristupio pismenom ispitu kako bi ostvario više bodove), unijeti ocjenu i označiti datum unosa ocjene. Nakon realizacije pismenog ispita moemo pristupiti usmenom ispitu. 
+
+[[Image:]]
+
+
+Slično kao u prethodnom slučaju, osim što je ovaj put ispit organiziran u jednoj ispitnoj dvorani. 
+
+
+[[Image:]]
+
+<center>Slika 2.12:40 Prikaz načina unosa i pohrane bodova kolokvija</center>
+
+
+Ovaj put su studenti drugačije grupirani u ispitne grupe I nedostaju oni koji nisu ostvarili dovoljan broj bodova za pristup usmenom ispitu. Nekima su unesene ocjene I datum unosa. U dnu vidimo mogućnost brisanja ostvarenih bodova onih studenata koji nisu zadovoljili na usmenom ispitu. U protivnom bodovi ostvareni u kolokviju (pismenom ispitu) se čuvaju za sljedeći rok. 
+
+=== ControllerView ===
+Dio koda controllera koji se odnosi na stavku “grupiranje za ispit”. 
+
+[[Image:]]
+
+<center>Slika 2.12:41 Kod klase ControllerView u slučaju pozivanja funkcija klasa povezanih uz svrstavanje studenata u ispitne grupe</center>
+
+=== View FormaGrupiranje ===
+[[Image:]]
+
+<center>Slika 2.12:42 Kod forme za kreiranje grupa</center>
+
+=== Kod Model IspitneGrupe ===
+[[Image:]]
+
+<center>Slika 2.12:43 Kod klase modela IspitneGrupe</center>
+
+== Rezervacija Dvorana ==
+[[Image:]]
+
+<center>Slika 2.13:44 Prikaz sučelja za rezervaciju dvorana</center>
+
+
+Moguće je odabrati s pomoćnog kalendara datum rezervacije, zatim biramo termin i dvoranu klikom na polje. 
+
+Ponovnim klikom na isto polje otkazujemo rezervaciju. Kad kursorom prijeđemo preko imena korisnika možemo vidjeti njegovu e-mail adresu (ukoliko ga želimo kontaktirati i zamoliti da nam eventualno prepusti neki termin). 
+
+U zajdonjoj zatvorenoj tablici (koju otvaramo klikom na desni ugao), pod nazivon “Vaše rezervacije dvorana, poveznice na kolegij-****” možemo pregledati također sve naše rezervacije i klikom unijeti event, odnosno automatski se klikom unosi ime kolegija nad kojim trenutno administriramo. 
+
+
+[[Image:]]
+
+<center>Slika 2.13:45 Prikaz tablice rezerviranih termina uz mogućnost dodavanja događaja</center>
+
+== Brisanje kolegija ==
+Prilikom kreiranja kolegija stvaraju se u bazi podataka 4 tablice povezane uz kolegij. Glavna tablica sadrži upisane studente i sve njihove podatke, dok su ostale tablice (kolokvij, ispit, grupiranje) pomoćne tablice. Sve tablice u nazivu sadrže prefiks koji odgovara identifikacijskom broju kreiranog kolegija, tako da su u tablici podataka jedinstvene, iako različiti korisnici mogu kreirati kolegij jednakog naziva. Zbog brzog popunjavanja baze i pretrbanog izlista kojegija neaktivnim kolegijima poželjno je brisati nepotrebne ili greškom kreirane kolegije. 
+
+[[Image:]]
+
+<center>Slika 2.14:46 Prikaz Brisanje kolegija</center>
+
+== ControllerGrid ==
+Vidjeli smo da je svaka tablica koju je moguće editirati, sortirati, grupirati itd. Prikazana posredstvom ControllerGrid klase i klase ViewGrid. ControllerGrid definira parametre i poziva razne funkcije jqGrid kontrole smještene u folderu “config”. Svaki prikaz ima specifične parametre i funkcije, ali html dokument za njihov prikaz jednak. 
+
+
+{| style="border-spacing:0;"
+| style="border:none;padding-top:0cm;padding-bottom:0cm;padding-left:0.191cm;padding-right:0.191cm;"| [[Image:]]
+
+<center>Slika 2.15:47 Kod postavki stupaca jqGrida</center>
+| style="border:none;padding-top:0cm;padding-bottom:0cm;padding-left:0.191cm;padding-right:0.191cm;"| Najprije možemo zadati određene parametre stupcima tablice koji predstavljaju određene stupce tablica iz baze podataka. Ukoliko to ne učinimo, kontrola će prezentirati tablicu na unaprijed zadani način, koji ne mora odgovarati izgledu izlista kakvog želimo. 
+
+U prikazanom primjeru smo zadali naziv stupcima, unijeli naziv odgovrajućeg stupa iz tablice baze podataka te unijeli njegovu širinu. Moguće je definirati još niz postavki, primjerice koji stupac je moguće izravno editirati u polju, kojem je moguće mijenjati širinu, koji je moguće sortirati, vrijednosti kojeg stupca se prebrojavaju, koji je skriven i još niz nebrojenih mogućnosti. 
+
+|}
+Na sličan način postavljamo i parametre tablice:
+
+
+[[Image:]]
+
+<center>Slika 2.15:48 Kod postavki tablice</center>
+
+
+Definiramo operacije koje je moguće izvoditi nad retcima:
+
+
+[[Image:]]
+
+<center>Slika 2.15:49 Definiranje omogućenih operacija nad retcima, vraćanje matrice</center>
+
+
+<nowiki>U primjeru se može vidjeti da postoji funkcionalnost $grid["export"] koja prikazane podatke prebacuje u izvještaj u xlsx formi, međutim ta funkcionalnost nije dostupna u besplatnoj verzije kontrole, pa je u ovom projektu realizirana na drugi način (koristeći podatke ovog </nowiki><nowiki>grida). Definiramo dominantnu tablicu iz koje vučemo podatke i SQL upit. Funkcija vraća jednoretčanu matricu sa nizom podtaka koje će koristiti ViewGrid (posredstvom ControllerView klase $prikaz = $this->tablica->pregledRezervacije($_GET['korisnik'],$_GET['ime']);). </nowiki>
+
+
+[[Image:]]
+
+<center>Slika 2.15:50 Prikaz View predloška grida uz omogućeno grupiranje tablice i kreiranje izvještaja u Excel-u</center>
+
+
+<nowiki>Ovaj dokument poziva niz js i css datoteka kontrole. Dugme za kreiranje izvještaja ima poveznicu do datoteke koja će koristiti podatke iz linka (export. php?ime='. $prikaz['naziv']. '&sql='. $prikaz['sql'] naziv tablice i SQL upit ). Vrijednosti cols i grid_id koristimo za izlist mogućnosti načina grupiranja podataka, te grupiranje podataka prema odabranoj opciji. </nowiki>
+
+[[Image:]]
+
+
+<center>Slika 2.15:51 Pomoćna klasa za isporuku Excel datoteke na temelju SQL upita</center>
+
+
+== Napredno pretraživanje i dodavanje studenata ==
+Jqgrid podržava i naprednu pretragu uz postavljanje neograničenog broja uvjeta, te dodavanje studenata direktno u tablicu . 
+
+[[Image:]]
+
+
+<center>Slika 2.16:52 Napredne mogućnosti jqGrid-a</center>
+
+
+== Postavljanje aplikacije na poslužitelj koji nudi besplatno udomljavanje web servisa u nekomercijalne svrhe ==
+* Uputstva za postavljanje stranice na Hostinger platformu : Kreiramo račun putem Gmail web servisa klikom na ikonu. 
+* U rubrici Hosting otvorimo novi račun i odaberemo besplatnu verziju. 
+* Odaberemo besplatni tip domene i odredimo njen naziv
+
+<center>[[Image:]]</center>
+
+<center>Slika 2.17:53 Kreiranje domene i računa za udomljavanje web stranice</center>
+
+* Klikom na upravljanje otvara se nova stranica na kojoj odaberemo stavku u središnjem stupcu pod nazivom „Baze“ i odaberemo MySQL bazu. 
+
+<center>[[Image:]]</center>
+
+<center>Slika 2.17:54 Kreiranje baze podataka</center>
+
+
+Potom se novokreirana baza pojavi u listi baza podataka
+
+[[Image:]]
+
+<center>Slika 2.17:55 Podatci baze podataka</center>
+
+
+* U lijevom stupcu kliknemo na phpMyAdmin, ulaz u phpMyAdmin se zatim pojavi u zadnjem stupcu tablice. 
+* U sučelju phpMyAdmin odaberemo „Uvoz“ i odaberemo datoteku phpmyreservation. sql koja se nalazi u mapama Administriranje/config i kliknemo dugme „Kreni“. 
+
+[[Image:]]
+
+
+<center>Slika 2.17:56 Unos tablica iz SQL datoteke</center>
+
+* U lijevom stupcu su se pojavile 4 tablice
+
+[[Image:]]
+
+
+<center>Slika 2.17:57 Prikaz unešenih tablica</center>
+
+* Sada kada je naša baza kreirana vratimo se na kontrolnu ploču i u hosting rubrici odaberemo novokreirani račun, možemo vidjeti kako izgleda naša novokreirana stranica
+
+[[Image:]]
+
+<center>Slika 2.17:58 Izgled Web stranice korisničkog računa</center>
+
+* Na kontrolnoj ploči odaberemo „Upravljanje datotekama“, obrišemo deafult. php datoteku, desnim klikom odaberemo „upload files“ datoteku i prinesemo prozoru datoteku index. php koja se nalazi u Mapi Administriranje. Zatim kreiramo mape identičnog naziva i rasporeda kao što su u Mapi Administriranje (ne uključujući i mapu Administriranje)i u njih na isti način dodajemo pripadajuće datoteke. 
+* Datoteke je jednostavnije prenijeti odjednom putem ftp pristupa koji je trenutno onemogućen za besplatne korisnike. Komprimiranu mapu u Zip-u postavimo u mapu datotečnog sustava, zatim njenu unutrašnjost prebacimo izvan mape. 
+* U postavljenoj mapi „config“ odaberemo datoteku config. php i desnim klikom odaberemo „edit file“. Izmijenimo podatke o bazi koje smo dobili prilikom kreiranja baze sa starim postavkama
+
+[[Image:]]
+
+
+<center>Slika 2.17:59 Promjena naziva u config/config. php datoteci prema novoj bazi podatka</center>
+
+* Naša stranica „nastava. esy. es“ sada izgleda drugačije
+
+[[Image:]]
+
+<center>Slika 2.17:60 Izgled web stranice nakon postavljanja</center>
+
+Aplikacija je spremna za upotrebu uz prethodno kreiranje korisničkog računa uz tajni kod 1234. 
+
+Istovjetna aplikacija se može testirati na adresi [http://nastava.zz.mu/ http://nastava. zz. mu] . 
